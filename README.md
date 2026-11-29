@@ -24,9 +24,9 @@ Material del taller sobre **Olas de Calor Marinas (OCM)** en la costa peruana: c
 
 ## 🎤 Seminario científico
 
-- Presentación del proyecto ReMoHES: objetivos y líneas de investigación - Adolfo Chamorro (pendiente)
+- [Presentación del proyecto ReMoHES: objetivos y líneas de investigación - Adolfo Chamorro](docs/remohes-pucp-2026-ac.pdf) (pendiente)
 - [Olas de calor marinas: características, mecanismos y detección - Alice Pietri](docs/remohes-pucp-2026-ap.pdf)
-- Modelamiento oceánico regional, El Niño y olas de calor marinas - Francois Colas (pendiente)
+- [Modelamiento oceánico regional, El Niño y olas de calor marinas - Francois Colas](docs/remohes-pucp-2026-fc.pdf)
 - [Aprendizaje no supervisado para la clasificación de olas de calor marinas - Daniel Camarena](https://danielcamarena.github.io/remohes-pucp-2026/remohes2026_deck/) (presentación web; fuente en [`docs/remohes2026_deck/`](docs/remohes2026_deck/))
 
 ---
