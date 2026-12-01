@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="es"><head>
-<script src="deck_files/libs/clipboard/clipboard.min.js"></script>
-<script src="deck_files/libs/quarto-html/tabby.min.js"></script>
-<script src="deck_files/libs/quarto-html/popper.min.js"></script>
-<script src="deck_files/libs/quarto-html/tippy.umd.min.js"></script>
-<link href="deck_files/libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="deck_files/libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="deck_files/libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+<script src="deck_standard_files/libs/clipboard/clipboard.min.js"></script>
+<script src="deck_standard_files/libs/quarto-html/tabby.min.js"></script>
+<script src="deck_standard_files/libs/quarto-html/popper.min.js"></script>
+<script src="deck_standard_files/libs/quarto-html/tippy.umd.min.js"></script>
+<link href="deck_standard_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="deck_standard_files/libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="deck_standard_files/libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
   <meta name="generator" content="quarto-1.11.9">
 
   <meta name="author" content="Daniel Camarena">
@@ -17,8 +17,8 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="deck_files/libs/revealjs/dist/reset.css">
-  <link rel="stylesheet" href="deck_files/libs/revealjs/dist/reveal.css">
+  <link rel="stylesheet" href="deck_standard_files/libs/revealjs/dist/reset.css">
+  <link rel="stylesheet" href="deck_standard_files/libs/revealjs/dist/reveal.css">
   <style>
     /* Default styles provided by pandoc.
     ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -38,11 +38,11 @@
       vertical-align: middle;
     }
   </style>
-  <link rel="stylesheet" href="deck_files/libs/revealjs/dist/theme/quarto-0e37c6035beb64c75a6ac85ae920501c.css">
-  <link href="deck_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
-  <link href="deck_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
-  <link href="deck_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
-  <link href="deck_files/libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
+  <link rel="stylesheet" href="deck_standard_files/libs/revealjs/dist/theme/quarto-7b1d1cf8c2e8b75f8021a75f8c42da49.css">
+  <link href="deck_standard_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
+  <link href="deck_standard_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
+  <link href="deck_standard_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
+  <link href="deck_standard_files/libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
   <style type="text/css">
     .reveal div.sourceCode {
       margin: 0;
@@ -537,7 +537,7 @@ Francois Colas
 <!-- [16] -->
 <div class="columns">
 <div class="column" style="width:70%;">
-<p><img data-src="assets/results_deck/tensor_pair.png" alt="Mapas de intensidad media de las olas de calor MHW 1997-1998 y MHW 2021-2024, sus 6 rasgos escalares, y la distancia del par entre todos los pares según escalares y según mapas"></p>
+<p><img data-src="assets/results_deck_standard/tensor_pair.png" alt="Mapas de intensidad media de las olas de calor MHW 1997-1998 y MHW 2021-2024, sus 6 rasgos escalares, y la distancia del par entre todos los pares según escalares y según mapas"></p>
 </div><div class="column formula" style="width:30%;">
 <p><strong>Escalares</strong> (<span class="math inline">\(p = 6\)</span> rasgos escalados): <span class="math display">\[d_E(A,B) = \frac{\lVert \mathbf{x}_A - \mathbf{x}_B \rVert}{\sqrt{p}}\]</span> <strong>Mapas</strong>, con <span class="math inline">\(T_x\)</span> = días en que la celda <span class="math inline">\(x\)</span> está dentro del evento: <span class="math display">\[D(x) = |T_x|, \qquad \bar{I}(x) = \frac{1}{D(x)} \sum_{t \in T_x} I(x,t)\]</span> (<span class="math inline">\(0\)</span> si la celda no está en el evento). <span class="math inline">\(\mathbf{u}_A\)</span> = el mapa suavizado (<span class="math inline">\(\sigma = 50\)</span> km), como vector de celdas oceánicas con <span class="math inline">\(\lVert \mathbf{u}_A \rVert = 1\)</span>: <span class="math display">\[d_{\cos}(A,B) = 1 - \mathbf{u}_A \cdot \mathbf{u}_B\]</span></p>
 </div></div>
@@ -604,7 +604,7 @@ Francois Colas
 <section id="dominios-de-análisis" class="slide level2">
 <h2>Dominios de análisis</h2>
 <!-- [R1] -->
-<img data-src="assets/results_deck/domains.png" class="r-stretch" alt="Mapa de los dominios: Pacífico, franja costera de 200 km (principal), franja de 300 km y caja Perú, con su número de celdas">
+<img data-src="assets/results_deck_standard/domains.png" class="r-stretch" alt="Mapa de los dominios: Pacífico, franja costera de 200 km (principal), franja de 300 km y caja Perú, con su número de celdas">
 <div class="caption">
 <p>Dominio principal: franja costera de 200 km (distancia a la costa continental entre 25°S y 5°N; 1 156 celdas). Un evento entra en un dominio si toca alguna de sus celdas. Como referencia, las regiones de los índices: Niño 1+2 (ICEN) y Niño 3 (ONI, que usa Niño 3.4; Niño 3 es la región de respuesta del Pacífico oriental). Todos los resultados: detector standard (Hobday), conectividad 6.</p>
 </div>
@@ -627,7 +627,7 @@ Francois Colas
 <!-- [R2] -->
 <div class="columns">
 <div class="column" style="width:68%;">
-<p><img data-src="assets/results_deck/episode_en2023_24.png" alt="Índices ONI e ICEN, porcentaje del Pacífico y de la franja bajo ola de calor, y mapas de días dentro de un evento e intensidad media, El Niño 2023-24"></p>
+<p><img data-src="assets/results_deck_standard/episode_en2023_24.png" alt="Índices ONI e ICEN, porcentaje del Pacífico y de la franja bajo ola de calor, y mapas de días dentro de un evento e intensidad media, El Niño 2023-24"></p>
 </div><div class="column" style="width:32%;">
 <ul>
 <li>El ICEN pasa de +2 °C en abril de 2023, antes que el ONI: el calentamiento empieza en la costa</li>
@@ -658,7 +658,7 @@ Francois Colas
 <!-- [R2b] -->
 <div class="columns">
 <div class="column" style="width:68%;">
-<p><img data-src="assets/results_deck/episode_en1997_98.png" alt="Índices ONI e ICEN, porcentaje del Pacífico y de la franja bajo ola de calor, y mapas de días dentro de un evento e intensidad media, El Niño 1997-98"></p>
+<p><img data-src="assets/results_deck_standard/episode_en1997_98.png" alt="Índices ONI e ICEN, porcentaje del Pacífico y de la franja bajo ola de calor, y mapas de días dentro de un evento e intensidad media, El Niño 1997-98"></p>
 </div><div class="column" style="width:32%;">
 <ul>
 <li>El ICEN llega a unos +4 °C a fines de 1997</li>
@@ -687,7 +687,7 @@ Francois Colas
 <section id="cuántos-eventos-llegan-a-la-franja" class="slide level2">
 <h2>¿Cuántos eventos llegan a la franja?</h2>
 <!-- [R3] → conclusión 2 -->
-<img data-src="assets/results_deck/counts_by_domain.png" class="r-stretch" alt="Número de eventos que tocan cada dominio según la conectividad 6, 18 y 26">
+<img data-src="assets/results_deck_standard/counts_by_domain.png" class="r-stretch" alt="Número de eventos que tocan cada dominio según la conectividad 6, 18 y 26">
 <div class="caption">
 <p>Tocan la franja de 200 km 1 334 eventos con conectividad 6, 1 282 con 18 y 1 281 con 26. Los tres dominios costeros comparten la escala (0-2500) para poder compararlos.</p>
 </div>
@@ -708,7 +708,7 @@ Francois Colas
 <section id="unos-pocos-eventos-dominan-separamos-el-10-mayor" class="slide level2">
 <h2>Unos pocos eventos dominan: separamos el 10 % mayor</h2>
 <!-- [R6] -->
-<img data-src="assets/results_deck/concentration.png" class="r-stretch" alt="Fracción acumulada de celdas-día del Pacífico y de la franja según el rango de los eventos">
+<img data-src="assets/results_deck_standard/concentration.png" class="r-stretch" alt="Fracción acumulada de celdas-día del Pacífico y de la franja según el rango de los eventos">
 <div class="caption">
 <p>Cómo leerla: los eventos se ordenan de mayor a menor por sus celdas-día dentro del dominio (eje x, escala log) y la curva suma su aporte. En la franja, 3 de 1 334 eventos superan la mitad de las celdas-día; se agrupan aparte los 134 eventos con mayor área máxima (10 %). La cohorte son los 134 eventos con <span class="math inline">\(A_{max} \ge 125\)</span> celdas (≈ 94 000 km²: celdas de 0,25°, unos 750 km² cada una en la latitud de la franja).</p>
 </div>
@@ -729,12 +729,12 @@ Francois Colas
 <section id="clases-por-intensidad-media-ī-dónde-ocurren" class="slide level2">
 <h2>Clases por intensidad media Ī: dónde ocurren</h2>
 <!-- [R7a] → conclusión 4 -->
-<img data-src="assets/results_deck/classes_A_frequency.png" class="r-stretch" alt="Frecuencia de ocupación de las 4 clases de los 134 eventos mayores, agrupados por sus mapas de intensidad media">
+<img data-src="assets/results_deck_standard/classes_A_frequency.png" class="r-stretch" alt="Frecuencia de ocupación de las 4 clases de los 134 eventos mayores, agrupados por sus mapas de intensidad media">
 <div class="caption">
 <p>134 eventos mayores, 4 clases por la forma de su mapa de intensidad media Ī (suavizado 50 km, distancia coseno, enlace promedio, k = 4). Color: porcentaje de los eventos de la clase que pasan por cada celda.</p>
 </div>
 <aside class="notes">
-<p>Clases de 66, 52, 13 y 3 eventos. C1 cubre todo el dominio, con más frecuencia en la costa norte y Ecuador; C2 el subtrópico y la costa sur; C3 la costa central de Perú; C4 la costa sur de Perú (3 eventos, evidencia limitada, pero el grupo aparece igual con k = 4, 6 y 8). Corte k = 4 (elegido por el usuario): el de mayor ARI medio entre k = 4, 6 y 8, sin clases de un solo evento (respaldo).</p>
+<p>Clases de 66, 52, 13 y 3 eventos. C1 cubre todo el dominio, con más frecuencia en la costa norte y Ecuador; C2 el subtrópico y la costa sur; C3 la costa central de Perú; C4 la costa sur de Perú (3 eventos, evidencia limitada, pero el grupo aparece igual con k = 4, 6 y 8). Corte k = 4 (elegido por el usuario): el de mayor ARI medio entre k = 4, 6 y 8 (submuestras del 80 % frente al corte completo; la fase 4 oficial compara submuestras entre sí), sin clases de un solo evento (respaldo).</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -750,7 +750,7 @@ Francois Colas
 <section id="clases-por-intensidad-media-ī-qué-tan-intensas" class="slide level2">
 <h2>Clases por intensidad media Ī: qué tan intensas</h2>
 <!-- [R7b] → conclusión 4 -->
-<img data-src="assets/results_deck/classes_A_intensity.png" class="r-stretch" alt="Intensidad media de cada una de las 4 clases agrupadas por mapas de intensidad media">
+<img data-src="assets/results_deck_standard/classes_A_intensity.png" class="r-stretch" alt="Intensidad media de cada una de las 4 clases agrupadas por mapas de intensidad media">
 <div class="caption">
 <p>Media de los mapas Ī (°C) de los eventos de cada clase que pasan por la celda. C1 concentra la lengua cálida ecuatorial y la costa norte de Perú.</p>
 </div>
@@ -771,7 +771,7 @@ Francois Colas
 <section id="en-qué-clase-están-los-episodios-conocidos" class="slide level2">
 <h2>¿En qué clase están los episodios conocidos?</h2>
 <!-- [R7e] → conclusión 5 -->
-<img data-src="assets/results_deck/episodes_by_class_A.png" class="r-stretch" alt="Eventos por clase del corte por intensidad media, con los eventos principales de los episodios conocidos: todos en C1">
+<img data-src="assets/results_deck_standard/episodes_by_class_A.png" class="r-stretch" alt="Eventos por clase del corte por intensidad media, con los eventos principales de los episodios conocidos: todos en C1">
 <div class="caption">
 <p>Corte por intensidad media Ī (σ = 50 km, k = 4): el evento principal de los 10 episodios de El Niño y El Niño Costero (7 eventos distintos) cae en C1.</p>
 </div>
@@ -792,7 +792,7 @@ Francois Colas
 <section id="clases-por-días-activos-d-dónde-ocurren" class="slide level2">
 <h2>Clases por días activos D: dónde ocurren</h2>
 <!-- [R7c] → conclusión 4 -->
-<img data-src="assets/results_deck/classes_B_frequency.png" class="r-stretch" alt="Frecuencia de ocupación de las 4 clases de los 134 eventos mayores, agrupados por sus mapas de días activos">
+<img data-src="assets/results_deck_standard/classes_B_frequency.png" class="r-stretch" alt="Frecuencia de ocupación de las 4 clases de los 134 eventos mayores, agrupados por sus mapas de días activos">
 <div class="caption">
 <p>Los mismos 134 eventos agrupados por la forma de su mapa de días activos D (suavizado 50 km, k = 4).</p>
 </div>
@@ -813,7 +813,7 @@ Francois Colas
 <section id="clases-por-días-activos-d-qué-tan-intensas" class="slide level2">
 <h2>Clases por días activos D: qué tan intensas</h2>
 <!-- [R7d] → conclusión 4 -->
-<img data-src="assets/results_deck/classes_B_intensity.png" class="r-stretch" alt="Intensidad media de cada una de las 4 clases agrupadas por mapas de días activos">
+<img data-src="assets/results_deck_standard/classes_B_intensity.png" class="r-stretch" alt="Intensidad media de cada una de las 4 clases agrupadas por mapas de días activos">
 <div class="caption">
 <p>Media de los mapas Ī (°C) de cada clase del corte por días activos.</p>
 </div>
@@ -834,7 +834,7 @@ Francois Colas
 <section id="episodios-conocidos-con-las-clases-de-días-activos-d" class="slide level2">
 <h2>Episodios conocidos con las clases de días activos D</h2>
 <!-- [R8] → conclusión 5 -->
-<img data-src="assets/results_deck/episodes_by_class_B.png" class="r-stretch" alt="Eventos por clase del corte por días activos, con los eventos principales de los episodios conocidos: 9 en C1 y El Niño 1991-92 en C2">
+<img data-src="assets/results_deck_standard/episodes_by_class_B.png" class="r-stretch" alt="Eventos por clase del corte por días activos, con los eventos principales de los episodios conocidos: 9 en C1 y El Niño 1991-92 en C2">
 <div class="caption">
 <p>Corte por días activos D (k = 4): 9 de los 10 episodios caen en C1; El Niño 1991-92 cae en C2, la clase subtropical y de la costa sur. Con el corte por intensidad Ī, los 10 caen en C1.</p>
 </div>
@@ -903,17 +903,17 @@ Francois Colas
 </section>
 <section id="dendrograma-clases-por-intensidad-media-ī" class="slide level2">
 <h2>Dendrograma: clases por intensidad media Ī</h2>
-<img data-src="assets/results_deck/dendrogram_A.png" class="r-stretch" alt="Dendrograma del corte por intensidad media, k = 4">
+<img data-src="assets/results_deck_standard/dendrogram_A.png" class="r-stretch" alt="Dendrograma del corte por intensidad media, k = 4">
 </section>
 <section id="dendrograma-clases-por-días-activos-d" class="slide level2">
 <h2>Dendrograma: clases por días activos D</h2>
-<img data-src="assets/results_deck/dendrogram_B.png" class="r-stretch" alt="Dendrograma del corte por días activos, k = 4">
+<img data-src="assets/results_deck_standard/dendrogram_B.png" class="r-stretch" alt="Dendrograma del corte por días activos, k = 4">
 </section>
 <section id="el-niño-1991-1992-en-la-franja-costera" class="slide level2">
 <h2>El Niño 1991-1992 en la franja costera</h2>
 <div class="columns">
 <div class="column" style="width:68%;">
-<p><img data-src="assets/results_deck/episode_en1991_92.png" alt="Índices ONI e ICEN, porcentaje del Pacífico y de la franja bajo ola de calor, y mapas de días dentro de un evento e intensidad media, El Niño 1991-92"></p>
+<p><img data-src="assets/results_deck_standard/episode_en1991_92.png" alt="Índices ONI e ICEN, porcentaje del Pacífico y de la franja bajo ola de calor, y mapas de días dentro de un evento e intensidad media, El Niño 1991-92"></p>
 </div><div class="column" style="width:32%;">
 <ul>
 <li>El ICEN llega a +2,0 °C en abril de 1992</li>
@@ -940,9 +940,9 @@ Francois Colas
 </section>
 <section id="el-niño-1991-1992-su-clase-depende-del-mapa" class="slide level2">
 <h2>El Niño 1991-1992: su clase depende del mapa</h2>
-<img data-src="assets/results_deck/event_6016_classes.png" class="r-stretch" alt="Mapas A y B suavizados del evento principal de El Niño 1991-92 y su distancia media a cada clase">
+<img data-src="assets/results_deck_standard/event_6016_classes.png" class="r-stretch" alt="Mapas A y B suavizados del evento principal de El Niño 1991-92 y su distancia media a cada clase">
 <div class="caption">
-<p>Con mapas de intensidad (A) pesa la lengua ecuatorial y la costa norte, y queda más cerca de C1; con días activos (B) pesa la costa central de Perú y la banda subtropical, y queda más cerca de C2. Las distancias a las clases son parecidas: es un evento de frontera (silhouette 0,06 con A y 0,04 con B).</p>
+<p>Con mapas de intensidad (A) pesa la lengua ecuatorial y la costa norte, y queda más cerca de C1; con días activos (B) pesa la costa central de Perú y la banda subtropical, y queda más cerca de C2. Las distancias a las clases son parecidas: es un evento de frontera (silhouette 0,06 con A y 0,03 con B).</p>
 </div>
 <aside class="notes">
 <p>A y B miden cosas distintas del mismo evento: dónde fue intenso y dónde duró. Un evento cuyo calentamiento intenso fue ecuatorial y breve, y cuya permanencia fue costera y subtropical, puede caer en clases distintas. La barra es la distancia media a los miembros de cada clase, que es lo que compara el enlace promedio; el árbol une grupos, no asigna eventos uno a uno, así que es una lectura, no la regla exacta de asignación.</p>
@@ -961,7 +961,7 @@ Francois Colas
 <section id="un-evento-conectado-puede-abarcar-varios-episodios" class="slide level2">
 <h2>Un evento conectado puede abarcar varios episodios</h2>
 <!-- [R5] → conclusión 1 -->
-<img data-src="assets/results_deck/episode_main_events.png" class="r-stretch" alt="Para cada episodio de El Niño, su ventana y la duración completa del evento con más celdas-día en la franja">
+<img data-src="assets/results_deck_standard/episode_main_events.png" class="r-stretch" alt="Para cada episodio de El Niño, su ventana y la duración completa del evento con más celdas-día en la franja">
 <div class="caption">
 <p>Para cada episodio, el evento con más celdas-día en la franja durante su ventana. Un mismo evento de 1 827 días (2014-2019) es el principal de El Niño 2014-16, El Niño Costero 2015-16 y El Niño Costero 2017; otro (2021-2024) lo es de El Niño y El Niño Costero 2023-24.</p>
 </div>
@@ -982,9 +982,9 @@ Francois Colas
 <section id="la-actividad-costera-sigue-al-icen" class="slide level2">
 <h2>La actividad costera sigue al ICEN</h2>
 <!-- [R4] → conclusión 3 -->
-<img data-src="assets/results_deck/activity_vs_oni_icen.png" class="r-stretch" alt="Porcentaje mensual del Pacífico y de la franja bajo ola de calor frente a ONI e ICEN, con la correlación según el desfase">
+<img data-src="assets/results_deck_standard/activity_vs_oni_icen.png" class="r-stretch" alt="Porcentaje mensual del Pacífico y de la franja bajo ola de calor frente a ONI e ICEN, con la correlación según el desfase">
 <div class="caption">
-<p>1982-2024: a desfase cero, el porcentaje mensual de la franja bajo ola de calor correlaciona r = 0,84 con el ICEN; el del Pacífico, r = 0,52 con el ONI.</p>
+<p>1983-2023 (meses comunes a todos los desfases): a desfase cero, el porcentaje mensual de la franja bajo ola de calor correlaciona r = 0,84 con el ICEN; el del Pacífico, r = 0,52 con el ONI.</p>
 </div>
 <aside class="notes">
 <p>El ICEN mide El Niño costero (Niño 1+2); el ONI, el del Pacífico central. La franja responde al costero. Banda: intervalo del 95 % por remuestreo de bloques de 12 meses. Es coherencia con un índice de TSM, no una prueba causal. La actividad costera mensual sigue al ICEN: r = 0,84 a desfase cero</p>
@@ -1009,19 +1009,19 @@ Francois Colas
 </div></div>
 
   <script>window.backupDefine = window.define; window.define = undefined;</script>
-  <script src="deck_files/libs/revealjs/dist/reveal.js"></script>
+  <script src="deck_standard_files/libs/revealjs/dist/reveal.js"></script>
   <!-- reveal.js plugins -->
-  <script src="deck_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script>
-  <script src="deck_files/libs/revealjs/plugin/pdf-export/pdfexport.js"></script>
-  <script src="deck_files/libs/revealjs/plugin/reveal-menu/menu.js"></script>
-  <script src="deck_files/libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script>
-  <script src="deck_files/libs/revealjs/plugin/quarto-support/support.js"></script>
+  <script src="deck_standard_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script>
+  <script src="deck_standard_files/libs/revealjs/plugin/pdf-export/pdfexport.js"></script>
+  <script src="deck_standard_files/libs/revealjs/plugin/reveal-menu/menu.js"></script>
+  <script src="deck_standard_files/libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script>
+  <script src="deck_standard_files/libs/revealjs/plugin/quarto-support/support.js"></script>
   
 
-  <script src="deck_files/libs/revealjs/plugin/notes/notes.js"></script>
-  <script src="deck_files/libs/revealjs/plugin/search/search.js"></script>
-  <script src="deck_files/libs/revealjs/plugin/zoom/zoom.js"></script>
-  <script src="deck_files/libs/revealjs/plugin/math/math.js"></script>
+  <script src="deck_standard_files/libs/revealjs/plugin/notes/notes.js"></script>
+  <script src="deck_standard_files/libs/revealjs/plugin/search/search.js"></script>
+  <script src="deck_standard_files/libs/revealjs/plugin/zoom/zoom.js"></script>
+  <script src="deck_standard_files/libs/revealjs/plugin/math/math.js"></script>
   <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
 
   <script>
